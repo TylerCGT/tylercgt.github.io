@@ -1,0 +1,103 @@
+body {
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    background: rgb(27, 27, 27);
+}
+
+h1{
+    font-size: 40pt;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+h2{
+    font-size: 20pt;
+    font-weight: normal;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+h3 {
+    font-weight: normal;
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #cbcbcb;
+    text-align: center;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+#pagecontainer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+}
+
+#pagemenu {
+    display: grid;
+    grid-auto-flow: row;
+    row-gap: 0px;
+    position: fixed;
+    grid-column: 1;
+}
+
+#pagemenu p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35pt;
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#mainbutton {
+    background: #5a5a5a;
+    color: #000000;
+}
+
+.pagebutton {
+    background: #bc8702;
+    color: white;
+    font-size: 32pt;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.pagebutton:hover {
+    background: #f7b202;
+    color:#000000;
+}
+
+#content {
+    grid-column: 2;
+    margin-right: 20px;
+}
+
+#content h2 {
+    margin: 0px;
+    padding: 0px;
+}
+
+#content p {
+    margin: 10px;
+    margin-left: 4%;
+    margin-right: 4%;
+    padding: 0;
+    font-size: 15pt;
+    text-indent: 40px;
+}
+
+#logo {
+    display: block;
+    margin-inline: auto;
+    width: 50%;
+    height: auto;
+}
+
+table {
+    margin-left: 5%;
+}
+table, th, td, tr{
+    border: 1px solid #bc8702;
+    padding: 1%;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml-transitional.dtd">
+
+<html>
+    <head>
+        <meta http-equiv="Content-type" content=""text/html; charset="UTF-8" />
+        <title>Survey</title>
+        <meta http-equiv="Content-Language" content="en-us" />
+
+        <meta name="description" content="Description" />
+        <meta name="keywords" content="Keywords" />
+
+        <style type="text/css" media="all">
+            @import "CSS/survey.css";
+        </style>
+
+    </head>
+
+        <body>
+        <div id="pagecontainer">
+
+            <div id="pagemenu">
+                <p><strong>Pages</strong></p>
+                <button id="mainbutton" class="pagebutton">Main Menu</button>
+                <button id="marikabutton" class="pagebutton">Queen Marika</button>
+                <button id="demigodsbutton" class="pagebutton">Demigods</button>
+                <button id="outergodsbutton" class="pagebutton">Outer Gods</button>
+                <button id="agesbutton" class="pagebutton">Ages</button>
+                <button id="sourcesbutton" class="pagebutton">Sources</button>
+                <button id="surveybutton" class="pagebutton" disabled>Survey</button>
+
+            </div>
+
+            <div id="content">
+                <h1>Survey</h1>
+                <br />
+
+                <p>
+                    Answer the following questions on a 1-5 scale. (1 being the worst, 3 being neutral, and 5 being the best)
+                </p>
+
+                <form id="survey" action="survey.html" method="post">
+                    <label for="satisfied">How satisfied were you with the content that was covered:</label>
+                    <select id="satisfied" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                    <br />
+
+                    <label for="interest">How interested were you in the content that was covered:</label>
+                    <select id="interest" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                    <br />
+
+                    <label for="visual">How satisfied were you with the visual elements:</label>
+                    <select id="visual" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                    <br />
+
+                    <label for="visual">How interested would you be in more topics/characters being covered:</label>
+                    <select id="visual" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                    <br />
+
+                    <label for="suggest">How likely are you to suggest this site to a friend that plays Elden Ring:</label>
+                    <select id="suggest" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                    <br />
+                    <br />
+
+                    <button type="submit">Submit</button>
+
+                </form>
+            </div>
+
+            <div id="blankdiv"></div>
+        </div>
+
+        <script src="JS/script.js"></script>
+
+    </body>
+</html>

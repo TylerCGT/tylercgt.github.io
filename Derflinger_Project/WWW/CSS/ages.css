@@ -1,0 +1,56 @@
+@import "master.css";
+
+#mainbutton {
+    background: #bc8702;
+    color: white;
+}
+
+#mainbutton:hover {
+    background: #f7b202;
+    color:#000000;
+}
+
+#agesbutton {
+    background: #5a5a5a;
+    color: #000000;
+}
+
+#placidusax {
+    display: block;
+    margin-inline: auto;
+    width: 40%;
+    height: auto;
+    clear: both;
+}
+
+#bayle {
+    display: block;
+    margin-inline: auto;
+    width: 40%;
+    height: auto;
+    clear: both;
+}
+
+#hornsenttowers {
+    display: block;
+    margin-inline: auto;
+    width: 50%;
+    height: auto;
+    clear: both;
+}
+
+#leyndell {
+    display: block;
+    margin-inline: auto;
+    width: 50%;
+    height: auto;
+    clear: both;
+}
+
+#giants {
+    display: block;
+    margin-inline: auto;
+    width: 40%;
+    height: auto;
+    clear: both;
+}
