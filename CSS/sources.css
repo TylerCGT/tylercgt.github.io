@@ -1,0 +1,33 @@
+@import "master.css";
+
+#mainbutton {
+    background: #bc8702;
+    color: white;
+}
+
+#mainbutton:hover {
+    background: #f7b202;
+    color:#000000;
+}
+
+#sourcesbutton {
+    background: #5a5a5a;
+    color: #000000;
+}
+
+#sourcelinks {
+    font-size: large;
+    margin-left: 10%;
+}
+
+a:link {
+    color: rgb(0, 170, 255);
+}
+
+a:visited {
+    color: rgb(255, 0, 255);
+}
+
+a:hover {
+    color: white;
+}
